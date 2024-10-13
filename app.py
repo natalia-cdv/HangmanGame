@@ -56,7 +56,7 @@ def check_lose():
     max_attempts = 6
     return attempts > max_attempts
 
-    # TODO TASK 4
+# TODO TASK 4
 #  Ensure that the function correctly checks if all letters in hidden_word are
 #  in the guessed_letters.
 def check_win():
