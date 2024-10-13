@@ -40,7 +40,6 @@ def get_display_word():
 def check_correct_guess(input_letter):
     global guessed_letters
 
-
 # TODO TASK 3
 #  Implement the logic that tracks the number of attempts and determines if
 #  the player has lost (attempts ≥ 6).
