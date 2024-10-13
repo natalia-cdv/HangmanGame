@@ -2,7 +2,7 @@ from flask import Flask, render_template, request, redirect, url_for
 import random
 app = Flask(__name__)
 
-words = ['python']
+words = ['python', 'flask', 'web', 'programming', 'hangman']
 
 hidden_word = ''
 guessed_letters = []
@@ -45,7 +45,7 @@ def check_correct_guess(input_letter):
         guessed_letters.append(input_letter)
         return True
     else:
-        guessed_letters.remove(input_letter)
+        guessed_letters.append(input_letter)
         return False
 
 # TODO TASK 3
